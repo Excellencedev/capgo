@@ -1,2 +1,0 @@
-Capgo
-Supabase
